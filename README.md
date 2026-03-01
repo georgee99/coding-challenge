@@ -14,18 +14,25 @@ dotnet restore
 dotnet run --project src/GateAnalytics.Api
 ```
 
-Swagger is available at:
-  - https://localhost:5292/swagger
+### Making Requests
+
+Once the API is running, open Swagger at at:
+```bash
+https://localhost:5292/swagger
+```
+Or call the endpoint directly via curl
+
+Request examples can be found [here](ANALYTICS_API.md#example-requests)
+
 
 ### Running tests
 ```bash
 dotnet test
 ```
 
-### Documentation
+### Additional Documentation
 
-More detailed documentation is available in: 
+More detailed documentation is available in the other markdowns: 
 
-  - SENSOR_EVENTS_README.md
-  - ANALYTICS_API.md
-
+  - [SENSOR_EVENTS_README](SENSOR_EVENTS_README.md)
+  - [ANALYTICS_API](ANALYTICS_API.md)
