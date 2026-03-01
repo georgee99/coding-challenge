@@ -1,0 +1,40 @@
+# Build 
+bin/
+obj/
+out/
+
+# VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+*.trx
+coverage/
+coverage.cobertura.xml
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# ASP.NET secrets
+secrets.json
+
+# Publish output
+publish/
+
+# Generated migrations
+*.Designer.cs

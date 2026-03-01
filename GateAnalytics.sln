@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B0F84EA5-1523-4D37-A052-E6CF69C00EBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GateAnalytics.Api", "src\GateAnalytics.Api\GateAnalytics.Api.csproj", "{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GateAnalytics.Application", "src\GateAnalytics.Application\GateAnalytics.Application.csproj", "{7C156E02-40F6-4721-9BB6-687061D87CF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GateAnalytics.Infrastructure", "src\GateAnalytics.Infrastructure\GateAnalytics.Infrastructure.csproj", "{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{75B35053-E1B8-44CB-AF07-6DAF98CFC2BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GateAnalytics.IntegrationTests", "tests\GateAnalytics.IntegrationTests\GateAnalytics.IntegrationTests.csproj", "{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C156E02-40F6-4721-9BB6-687061D87CF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C156E02-40F6-4721-9BB6-687061D87CF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C156E02-40F6-4721-9BB6-687061D87CF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C156E02-40F6-4721-9BB6-687061D87CF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8AC9F688-5E65-42DD-8F6F-0C6EA789DE38} = {B0F84EA5-1523-4D37-A052-E6CF69C00EBA}
+		{7C156E02-40F6-4721-9BB6-687061D87CF3} = {B0F84EA5-1523-4D37-A052-E6CF69C00EBA}
+		{16FAE3B2-1BF2-4108-9B85-A7A954ED8E7A} = {B0F84EA5-1523-4D37-A052-E6CF69C00EBA}
+		{D806F8A5-1C96-4DFD-9956-F6ACD3E339E9} = {75B35053-E1B8-44CB-AF07-6DAF98CFC2BE}
+	EndGlobalSection
+EndGlobal
